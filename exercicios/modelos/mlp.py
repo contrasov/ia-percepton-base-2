@@ -81,7 +81,7 @@ class MLP:
             self.b1 -= lr * db1
 
     def treinar(self, X, y, epocas=None, tamanho_lote=128):
-        """Mantém a interface histórica usada pelo Exercício 1."""
+        """Treina por épocas e retorna a taxa de erro de cada uma."""
         total_epocas = self.epocas if epocas is None else epocas
         rng = np.random.default_rng(41)
         historico = []

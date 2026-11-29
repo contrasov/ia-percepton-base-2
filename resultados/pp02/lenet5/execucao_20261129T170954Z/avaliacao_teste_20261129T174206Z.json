@@ -1,0 +1,11 @@
+{
+  "amostras_teste": 10000,
+  "loss": 0.033122897148132324,
+  "acuracia": 0.9893,
+  "classificacoes_corretas": 9893,
+  "quantidade_parametros": 61706,
+  "tempo_inferencia_total_segundos": 1.2824981960002333,
+  "tempo_inferencia_por_digito_milissegundos": 0.12824981960002332,
+  "epoca_avaliada": 27,
+  "dispositivo": "cpu"
+}

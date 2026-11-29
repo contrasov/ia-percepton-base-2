@@ -1,0 +1,88 @@
+{
+  "modelo": "cnn",
+  "execucao_modelo": "/home/pc-travou/Codigos/ia-lista-aprendizado/resultados/pp02/cnn/execucao_20261129T194718Z",
+  "amostras_teste": 10000,
+  "acuracia_baseline_esperada": 0.9852,
+  "acuracia_baseline_calculada": 0.9851999878883362,
+  "acuracia_baseline_avaliacao_salva": 0.9852,
+  "baseline_confere_valor_esperado": true,
+  "baseline_confere_avaliacao_salva": true,
+  "direcoes": [
+    "cima",
+    "baixo",
+    "esquerda",
+    "direita"
+  ],
+  "resultados": [
+    {
+      "deslocamento_pixels": 0,
+      "acuracia_por_direcao": {
+        "cima": 0.9851999878883362,
+        "baixo": 0.9851999878883362,
+        "esquerda": 0.9851999878883362,
+        "direita": 0.9851999878883362
+      },
+      "acuracia_media": 0.9851999878883362
+    },
+    {
+      "deslocamento_pixels": 1,
+      "acuracia_por_direcao": {
+        "cima": 0.986299991607666,
+        "baixo": 0.9833999872207642,
+        "esquerda": 0.9850999712944031,
+        "direita": 0.9858999848365784
+      },
+      "acuracia_media": 0.9851749837398529
+    },
+    {
+      "deslocamento_pixels": 2,
+      "acuracia_por_direcao": {
+        "cima": 0.9843000173568726,
+        "baixo": 0.982699990272522,
+        "esquerda": 0.9853000044822693,
+        "direita": 0.9865000247955322
+      },
+      "acuracia_media": 0.984700009226799
+    },
+    {
+      "deslocamento_pixels": 3,
+      "acuracia_por_direcao": {
+        "cima": 0.9807999730110168,
+        "baixo": 0.9807999730110168,
+        "esquerda": 0.9858999848365784,
+        "direita": 0.9854000210762024
+      },
+      "acuracia_media": 0.9832249879837036
+    },
+    {
+      "deslocamento_pixels": 4,
+      "acuracia_por_direcao": {
+        "cima": 0.9736999869346619,
+        "baixo": 0.9679999947547913,
+        "esquerda": 0.9837999939918518,
+        "direita": 0.9836999773979187
+      },
+      "acuracia_media": 0.9772999882698059
+    },
+    {
+      "deslocamento_pixels": 5,
+      "acuracia_por_direcao": {
+        "cima": 0.9596999883651733,
+        "baixo": 0.9358999729156494,
+        "esquerda": 0.9815999865531921,
+        "direita": 0.9811999797821045
+      },
+      "acuracia_media": 0.9645999819040298
+    },
+    {
+      "deslocamento_pixels": 6,
+      "acuracia_por_direcao": {
+        "cima": 0.9348999857902527,
+        "baixo": 0.8734999895095825,
+        "esquerda": 0.9765999913215637,
+        "direita": 0.9765999913215637
+      },
+      "acuracia_media": 0.9403999894857407
+    }
+  ]
+}

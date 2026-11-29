@@ -1,0 +1,4 @@
+modelo,epoca,loss_teste,acuracia_teste_percent,classificacoes_corretas,parametros_treinaveis,tempo_inferencia_ms_por_digito,checkpoint
+MLP,24,0.06956590173569994,97.94,9794,101770,0.017591761400399263,resultados/pp02/execucao_20261128T223328Z
+LeNet-5,27,0.033122897148132324,98.92999999999999,9893,61706,0.12824981960002332,resultados/pp02/lenet5/execucao_20261129T170954Z
+CNN com augmentation,18,0.04222581176757813,98.52,9852,9950,0.18078324980015167,resultados/pp02/cnn/execucao_20261129T194718Z

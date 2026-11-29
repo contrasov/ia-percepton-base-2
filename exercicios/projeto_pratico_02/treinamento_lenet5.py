@@ -18,7 +18,7 @@ from exercicios.projeto_pratico_02.dados import RAIZ_PROJETO, carregar_treino_va
 
 
 # Hiperparâmetros editáveis antes do treinamento.
-TAXA_APRENDIZADO = 0.05
+TAXA_APRENDIZADO = 0.08
 TAMANHO_LOTE = 100
 EPOCAS_MAXIMAS = 30
 PACIENCIA = 5

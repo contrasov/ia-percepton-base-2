@@ -1,0 +1,362 @@
+{
+  "configuracao": {
+    "taxa_aprendizado": 0.08,
+    "otimizador": "SGD sem momentum",
+    "tamanho_lote": 100,
+    "epocas_maximas": 30,
+    "paciencia": 5,
+    "semente": 41,
+    "dispositivo": "cpu",
+    "amostras_treino": 55000,
+    "amostras_validacao": 5000,
+    "divisao_original_treino": 55000,
+    "divisao_original_validacao": 5000
+  },
+  "quantidade_parametros": 61706,
+  "melhor_epoca": 27,
+  "epocas_executadas": 30,
+  "duracao_treinamento_segundos": 504.9953029969911,
+  "metricas_melhor_epoca": {
+    "epoca": 27,
+    "treino": {
+      "loss": 0.009663342377805913,
+      "acuracia": 0.9979636363636364
+    },
+    "validacao": {
+      "loss": 0.039856008931528776,
+      "acuracia": 0.987
+    }
+  },
+  "historico": [
+    {
+      "epoca": 1,
+      "treino": {
+        "loss": 0.2749550272524357,
+        "acuracia": 0.9172545454545454
+      },
+      "validacao": {
+        "loss": 0.2742983591556549,
+        "acuracia": 0.9172
+      }
+    },
+    {
+      "epoca": 2,
+      "treino": {
+        "loss": 0.1535116208344698,
+        "acuracia": 0.9542
+      },
+      "validacao": {
+        "loss": 0.1593610644340515,
+        "acuracia": 0.9532
+      }
+    },
+    {
+      "epoca": 3,
+      "treino": {
+        "loss": 0.10852113327180797,
+        "acuracia": 0.9674
+      },
+      "validacao": {
+        "loss": 0.11779428526759148,
+        "acuracia": 0.9644
+      }
+    },
+    {
+      "epoca": 4,
+      "treino": {
+        "loss": 0.09058960833332755,
+        "acuracia": 0.9736
+      },
+      "validacao": {
+        "loss": 0.09927479218691587,
+        "acuracia": 0.9692
+      }
+    },
+    {
+      "epoca": 5,
+      "treino": {
+        "loss": 0.06612716681069948,
+        "acuracia": 0.9802181818181818
+      },
+      "validacao": {
+        "loss": 0.07561612943187355,
+        "acuracia": 0.977
+      }
+    },
+    {
+      "epoca": 6,
+      "treino": {
+        "loss": 0.05693599128249017,
+        "acuracia": 0.9826909090909091
+      },
+      "validacao": {
+        "loss": 0.06975518476217984,
+        "acuracia": 0.9768
+      }
+    },
+    {
+      "epoca": 7,
+      "treino": {
+        "loss": 0.05255699503066188,
+        "acuracia": 0.9844181818181819
+      },
+      "validacao": {
+        "loss": 0.06402628669515252,
+        "acuracia": 0.9798
+      }
+    },
+    {
+      "epoca": 8,
+      "treino": {
+        "loss": 0.04345706720116802,
+        "acuracia": 0.9872545454545455
+      },
+      "validacao": {
+        "loss": 0.05730689799413085,
+        "acuracia": 0.9818
+      }
+    },
+    {
+      "epoca": 9,
+      "treino": {
+        "loss": 0.0408953807473352,
+        "acuracia": 0.9879454545454546
+      },
+      "validacao": {
+        "loss": 0.057539510913193224,
+        "acuracia": 0.9846
+      }
+    },
+    {
+      "epoca": 10,
+      "treino": {
+        "loss": 0.03615519699725238,
+        "acuracia": 0.9893272727272727
+      },
+      "validacao": {
+        "loss": 0.05077614288777113,
+        "acuracia": 0.9854
+      }
+    },
+    {
+      "epoca": 11,
+      "treino": {
+        "loss": 0.03514252636581659,
+        "acuracia": 0.9898363636363636
+      },
+      "validacao": {
+        "loss": 0.05142020728439092,
+        "acuracia": 0.9834
+      }
+    },
+    {
+      "epoca": 12,
+      "treino": {
+        "loss": 0.03436063615478237,
+        "acuracia": 0.9902
+      },
+      "validacao": {
+        "loss": 0.05580432567745447,
+        "acuracia": 0.9824
+      }
+    },
+    {
+      "epoca": 13,
+      "treino": {
+        "loss": 0.028457534228959545,
+        "acuracia": 0.9918
+      },
+      "validacao": {
+        "loss": 0.04537785063497722,
+        "acuracia": 0.9856
+      }
+    },
+    {
+      "epoca": 14,
+      "treino": {
+        "loss": 0.024885925980157812,
+        "acuracia": 0.9931272727272727
+      },
+      "validacao": {
+        "loss": 0.04469527317211032,
+        "acuracia": 0.9862
+      }
+    },
+    {
+      "epoca": 15,
+      "treino": {
+        "loss": 0.022343471455599437,
+        "acuracia": 0.9937818181818182
+      },
+      "validacao": {
+        "loss": 0.04456239605788141,
+        "acuracia": 0.9868
+      }
+    },
+    {
+      "epoca": 16,
+      "treino": {
+        "loss": 0.023163237034724178,
+        "acuracia": 0.9934727272727273
+      },
+      "validacao": {
+        "loss": 0.04582691952120513,
+        "acuracia": 0.9854
+      }
+    },
+    {
+      "epoca": 17,
+      "treino": {
+        "loss": 0.019580307289407673,
+        "acuracia": 0.9946
+      },
+      "validacao": {
+        "loss": 0.041843727603554724,
+        "acuracia": 0.9868
+      }
+    },
+    {
+      "epoca": 18,
+      "treino": {
+        "loss": 0.018782434959853576,
+        "acuracia": 0.9946727272727273
+      },
+      "validacao": {
+        "loss": 0.04337030765134841,
+        "acuracia": 0.986
+      }
+    },
+    {
+      "epoca": 19,
+      "treino": {
+        "loss": 0.018414291447578845,
+        "acuracia": 0.9950181818181818
+      },
+      "validacao": {
+        "loss": 0.04303353093098849,
+        "acuracia": 0.9848
+      }
+    },
+    {
+      "epoca": 20,
+      "treino": {
+        "loss": 0.016261099390473894,
+        "acuracia": 0.9956727272727273
+      },
+      "validacao": {
+        "loss": 0.042134333052672446,
+        "acuracia": 0.9866
+      }
+    },
+    {
+      "epoca": 21,
+      "treino": {
+        "loss": 0.01462919345474802,
+        "acuracia": 0.9964
+      },
+      "validacao": {
+        "loss": 0.042015824052505195,
+        "acuracia": 0.9866
+      }
+    },
+    {
+      "epoca": 22,
+      "treino": {
+        "loss": 0.013735478636914525,
+        "acuracia": 0.9964727272727273
+      },
+      "validacao": {
+        "loss": 0.040683142847847194,
+        "acuracia": 0.9872
+      }
+    },
+    {
+      "epoca": 23,
+      "treino": {
+        "loss": 0.01325240109570917,
+        "acuracia": 0.9966545454545455
+      },
+      "validacao": {
+        "loss": 0.04141442873515189,
+        "acuracia": 0.9876
+      }
+    },
+    {
+      "epoca": 24,
+      "treino": {
+        "loss": 0.012538911228872497,
+        "acuracia": 0.9969636363636364
+      },
+      "validacao": {
+        "loss": 0.039929174156859516,
+        "acuracia": 0.9876
+      }
+    },
+    {
+      "epoca": 25,
+      "treino": {
+        "loss": 0.01622215834287503,
+        "acuracia": 0.9953454545454545
+      },
+      "validacao": {
+        "loss": 0.046991514898836614,
+        "acuracia": 0.9854
+      }
+    },
+    {
+      "epoca": 26,
+      "treino": {
+        "loss": 0.011941240787167441,
+        "acuracia": 0.9972181818181818
+      },
+      "validacao": {
+        "loss": 0.043267914711032064,
+        "acuracia": 0.9864
+      }
+    },
+    {
+      "epoca": 27,
+      "treino": {
+        "loss": 0.009663342377805913,
+        "acuracia": 0.9979636363636364
+      },
+      "validacao": {
+        "loss": 0.039856008931528776,
+        "acuracia": 0.987
+      }
+    },
+    {
+      "epoca": 28,
+      "treino": {
+        "loss": 0.01069238883400844,
+        "acuracia": 0.9975272727272727
+      },
+      "validacao": {
+        "loss": 0.04308957867207937,
+        "acuracia": 0.9866
+      }
+    },
+    {
+      "epoca": 29,
+      "treino": {
+        "loss": 0.008326852122924968,
+        "acuracia": 0.9984909090909091
+      },
+      "validacao": {
+        "loss": 0.04020803197054192,
+        "acuracia": 0.9874
+      }
+    },
+    {
+      "epoca": 30,
+      "treino": {
+        "loss": 0.008756347161252051,
+        "acuracia": 0.9982727272727273
+      },
+      "validacao": {
+        "loss": 0.04195773357409052,
+        "acuracia": 0.9868
+      }
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+deslocamento_pixels,sem_augmentation_cima_percent,sem_augmentation_baixo_percent,sem_augmentation_esquerda_percent,sem_augmentation_direita_percent,sem_augmentation_media_percent,com_augmentation_cima_percent,com_augmentation_baixo_percent,com_augmentation_esquerda_percent,com_augmentation_direita_percent,com_augmentation_media_percent
+0,98.54,98.54,98.54,98.54,98.54,98.32,98.32,98.32,98.32,98.32
+1,98.2,98.14,98.48,98.48,98.32,98.34,98.28,98.26,98.5,98.34
+2,97.02,96.68,98.28,98.34,97.58,98.36,98.06,98.24,98.3,98.24
+3,94.48,93.94,97.86,98.2,96.12,97.68,97.76,98.34,98.36,98.04
+4,91.34,89.58,97.0,97.74,93.92,96.94,96.46,98.16,98.3,97.46
+5,87.18,82.32,94.54,97.12,90.29,95.56,92.78,97.74,98.08,96.04
+6,80.36,73.9,89.9,95.56,84.93,93.64,86.32,97.1,97.24,93.58

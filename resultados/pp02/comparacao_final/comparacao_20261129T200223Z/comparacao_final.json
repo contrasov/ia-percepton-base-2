@@ -1,0 +1,97 @@
+{
+  "conjunto": "teste",
+  "amostras": 10000,
+  "modelos": {
+    "MLP": {
+      "modelo": "MLP",
+      "checkpoint": "resultados/pp02/execucao_20261128T223328Z",
+      "epoca": 24,
+      "loss_teste": 0.06956590173569994,
+      "acuracia_teste_percent": 97.94,
+      "classificacoes_corretas": 9794,
+      "parametros_treinaveis": 101770,
+      "tempo_inferencia_ms_por_digito": 0.017591761400399263,
+      "arquivo_avaliacao": "resultados/pp02/execucao_20261128T223328Z/avaliacao_teste_20261128T223857Z.json"
+    },
+    "LeNet-5": {
+      "modelo": "LeNet-5",
+      "checkpoint": "resultados/pp02/lenet5/execucao_20261129T170954Z",
+      "epoca": 27,
+      "loss_teste": 0.033122897148132324,
+      "acuracia_teste_percent": 98.92999999999999,
+      "classificacoes_corretas": 9893,
+      "parametros_treinaveis": 61706,
+      "tempo_inferencia_ms_por_digito": 0.12824981960002332,
+      "arquivo_avaliacao": "resultados/pp02/lenet5/execucao_20261129T170954Z/avaliacao_teste_20261129T174206Z.json"
+    },
+    "CNN com augmentation": {
+      "modelo": "CNN com augmentation",
+      "checkpoint": "resultados/pp02/cnn/execucao_20261129T194718Z",
+      "epoca": 18,
+      "loss_teste": 0.04222581176757813,
+      "acuracia_teste_percent": 98.52,
+      "classificacoes_corretas": 9852,
+      "parametros_treinaveis": 9950,
+      "tempo_inferencia_ms_por_digito": 0.18078324980015167,
+      "arquivo_avaliacao": "resultados/pp02/cnn/execucao_20261129T194718Z/avaliacao_teste_20261129T200019Z.json"
+    }
+  },
+  "deslocamentos": [
+    {
+      "deslocamento_pixels": 0,
+      "acuracia_media_por_modelo_percent": {
+        "MLP": 97.94,
+        "LeNet-5": 98.9300012588501,
+        "CNN com augmentation": 98.51999878883362
+      }
+    },
+    {
+      "deslocamento_pixels": 1,
+      "acuracia_media_por_modelo_percent": {
+        "MLP": 95.8275,
+        "LeNet-5": 98.36750030517578,
+        "CNN com augmentation": 98.51749837398529
+      }
+    },
+    {
+      "deslocamento_pixels": 2,
+      "acuracia_media_por_modelo_percent": {
+        "MLP": 81.875,
+        "LeNet-5": 95.31750082969666,
+        "CNN com augmentation": 98.4700009226799
+      }
+    },
+    {
+      "deslocamento_pixels": 3,
+      "acuracia_media_por_modelo_percent": {
+        "MLP": 54.537499999999994,
+        "LeNet-5": 84.08749997615814,
+        "CNN com augmentation": 98.32249879837036
+      }
+    },
+    {
+      "deslocamento_pixels": 4,
+      "acuracia_media_por_modelo_percent": {
+        "MLP": 31.107499999999998,
+        "LeNet-5": 62.107498943805695,
+        "CNN com augmentation": 97.72999882698059
+      }
+    },
+    {
+      "deslocamento_pixels": 5,
+      "acuracia_media_por_modelo_percent": {
+        "MLP": 17.632499999999997,
+        "LeNet-5": 41.14999920129776,
+        "CNN com augmentation": 96.45999819040298
+      }
+    },
+    {
+      "deslocamento_pixels": 6,
+      "acuracia_media_por_modelo_percent": {
+        "MLP": 11.645,
+        "LeNet-5": 27.93250046670437,
+        "CNN com augmentation": 94.03999894857407
+      }
+    }
+  ]
+}
