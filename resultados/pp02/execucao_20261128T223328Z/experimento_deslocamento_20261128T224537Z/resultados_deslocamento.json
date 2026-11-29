@@ -1,0 +1,87 @@
+{
+  "execucao_modelo": "/home/pc-travou/Codigos/ia-lista-aprendizado/resultados/pp02/execucao_20261128T223328Z",
+  "amostras_teste": 10000,
+  "acuracia_baseline_esperada": 0.9794,
+  "acuracia_baseline_calculada": 0.9794,
+  "acuracia_baseline_avaliacao_salva": 0.9794,
+  "baseline_confere_valor_esperado": true,
+  "baseline_confere_avaliacao_salva": true,
+  "direcoes": [
+    "cima",
+    "baixo",
+    "esquerda",
+    "direita"
+  ],
+  "resultados": [
+    {
+      "deslocamento_pixels": 0,
+      "acuracia_por_direcao": {
+        "cima": 0.9794,
+        "baixo": 0.9794,
+        "esquerda": 0.9794,
+        "direita": 0.9794
+      },
+      "acuracia_media": 0.9794
+    },
+    {
+      "deslocamento_pixels": 1,
+      "acuracia_por_direcao": {
+        "cima": 0.952,
+        "baixo": 0.9586,
+        "esquerda": 0.9581,
+        "direita": 0.9644
+      },
+      "acuracia_media": 0.958275
+    },
+    {
+      "deslocamento_pixels": 2,
+      "acuracia_por_direcao": {
+        "cima": 0.8151,
+        "baixo": 0.8198,
+        "esquerda": 0.7931,
+        "direita": 0.847
+      },
+      "acuracia_media": 0.81875
+    },
+    {
+      "deslocamento_pixels": 3,
+      "acuracia_por_direcao": {
+        "cima": 0.5185,
+        "baixo": 0.5284,
+        "esquerda": 0.5595,
+        "direita": 0.5751
+      },
+      "acuracia_media": 0.5453749999999999
+    },
+    {
+      "deslocamento_pixels": 4,
+      "acuracia_por_direcao": {
+        "cima": 0.2655,
+        "baixo": 0.2638,
+        "esquerda": 0.3755,
+        "direita": 0.3395
+      },
+      "acuracia_media": 0.311075
+    },
+    {
+      "deslocamento_pixels": 5,
+      "acuracia_por_direcao": {
+        "cima": 0.149,
+        "baixo": 0.1268,
+        "esquerda": 0.2429,
+        "direita": 0.1866
+      },
+      "acuracia_media": 0.17632499999999998
+    },
+    {
+      "deslocamento_pixels": 6,
+      "acuracia_por_direcao": {
+        "cima": 0.128,
+        "baixo": 0.0631,
+        "esquerda": 0.168,
+        "direita": 0.1067
+      },
+      "acuracia_media": 0.11645
+    }
+  ]
+}

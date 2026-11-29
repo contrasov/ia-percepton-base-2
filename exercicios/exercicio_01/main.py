@@ -1,10 +1,17 @@
 import argparse
 import gzip
 from pathlib import Path
+import sys
 from urllib.request import urlretrieve
 
 import matplotlib.pyplot as plt
 import numpy as np
+
+# Permite executar este arquivo diretamente, como documentado no Exercício 1.
+if __package__ in (None, ""):
+    sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+
+from exercicios.modelos.mlp import MLP
 
 
 # BASES
@@ -125,57 +132,6 @@ class Perceptron:
 
     def prever(self, X):
         return np.argmax(X @ self.pesos + self.vies, axis=1)
-
-
-class MLP:
-    """Rede totalmente conectada com uma camada oculta ReLU e saída softmax."""
-
-    def __init__(self, entradas=784, ocultos=128, classes=10, taxa_aprendizado=0.1, epocas=EPOCAS_MLP, seed=SEMENTE):
-        rng = np.random.default_rng(seed)
-        self.taxa_aprendizado = taxa_aprendizado
-        self.epocas = epocas
-        self.W1 = rng.normal(0, np.sqrt(2 / entradas), (entradas, ocultos))
-        self.b1 = np.zeros(ocultos)
-        self.W2 = rng.normal(0, np.sqrt(2 / ocultos), (ocultos, classes))
-        self.b2 = np.zeros(classes)
-
-    def prever(self, X):
-        oculto = np.maximum(0, X @ self.W1 + self.b1)
-        return np.argmax(oculto @ self.W2 + self.b2, axis=1)
-
-    def treinar(self, X, y, epocas=None, tamanho_lote=128):
-        total_epocas = self.epocas if epocas is None else epocas
-        rng = np.random.default_rng(SEMENTE)
-        historico = []
-        for epoca in range(total_epocas):
-            ordem = rng.permutation(len(X))
-            for inicio in range(0, len(X), tamanho_lote):
-                indices = ordem[inicio:inicio + tamanho_lote]
-                xb, yb = X[indices], y[indices]
-                z1 = xb @ self.W1 + self.b1
-                h = np.maximum(0, z1)
-                logits = h @ self.W2 + self.b2
-                logits -= logits.max(axis=1, keepdims=True)
-                probs = np.exp(logits)
-                probs /= probs.sum(axis=1, keepdims=True)
-                probs[np.arange(len(yb)), yb] -= 1
-                probs /= len(yb)
-
-                dW2 = h.T @ probs
-                db2 = probs.sum(axis=0)
-                dz1 = (probs @ self.W2.T) * (z1 > 0)
-                dW1 = xb.T @ dz1
-                db1 = dz1.sum(axis=0)
-                lr = self.taxa_aprendizado
-                self.W2 -= lr * dW2
-                self.b2 -= lr * db2
-                self.W1 -= lr * dW1
-                self.b1 -= lr * db1
-
-            erro = float(np.mean(self.prever(X) != y))
-            historico.append(erro)
-            print(f"  Época {epoca + 1}/{total_epocas} — erro: {erro:.2%}")
-        return historico
 
 
 def main():

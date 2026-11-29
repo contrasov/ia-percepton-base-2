@@ -1,0 +1,9 @@
+{
+  "amostras_teste": 10000,
+  "loss": 0.06956590173569994,
+  "acuracia": 0.9794,
+  "quantidade_parametros": 101770,
+  "tempo_inferencia_total_segundos": 0.17591761400399264,
+  "tempo_inferencia_por_digito_milissegundos": 0.017591761400399263,
+  "epoca_avaliada": 24
+}
